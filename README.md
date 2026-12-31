@@ -1,35 +1,33 @@
 # Satyawan Singh
 
-Machine output should be provable, not trusted.
+Software and data engineer working in Python, SQL and Rust. I like finding out why two systems disagree about the same number, then leaving behind a test so it stays fixed.
 
-I build systems that check themselves — formally verified software, conformal AI,
-and zero-knowledge compliance. Everything here is real, dated, and checkable.
+## CoW Protocol
 
-## Verified Software
-- [cargo-vouch](https://github.com/ss1738/cargo-vouch) — Proves a Rust function is panic-free (Kani); never fakes a pass
-- [clean-poseidon2](https://github.com/ss1738/clean-poseidon2) — Machine-checked soundness in Lean 4; discharges an axiom Veridise's Semaphore v3 audit assumed
-- [epbs-formal](https://github.com/ss1738/epbs-formal) — TLC-verified TLA+ model of Ethereum ePBS (EIP-7732)
+I completed a [CoW DAO grant](https://forum.cow.fi/t/3569) that checks the community Rust SDK signs orders exactly as CoW's production services do.
 
-## Verified AI
-- [qualkit](https://github.com/ss1738/qualkit) — Pre-flight assurance for quantized conformal models; 60/60 validation runs across 2 datasets, 2 architectures, 5 bit-widths
-- [proof-carrying-safety-shield](https://github.com/ss1738/proof-carrying-safety-shield) — z3-verified runtime gate for autonomous systems
-- [proof-carrying-ai](https://github.com/ss1738/proof-carrying-ai) — Coq + zero-knowledge compliance certificates for agent actions
+- [Fixture generator](https://github.com/cowdao-grants/cow-rs/pull/63) that takes its expected values from CoW's own services code
+- [Conformance test](https://github.com/cowdao-grants/cow-rs/pull/68) that now runs as a required CI check
 
-**Verified AI — Libraries**
-`certain` — conformal prediction · `groundkit` — LLM grounding · `stigma` — agent consensus · `disco` — verifier-gated search
-*Zero-dependency. Each does one thing: check the output, don't trust it.*
+## On-chain data
 
-## Verified Finance
-- [rwa-credit-proof](https://github.com/ss1738/rwa-credit-proof) — ZK proof-of-solvency for tokenized private credit, verified on Solana and EVM
-- [ton-jetton-review](https://github.com/ss1738/ton-jetton-review) — z3-backed security review of TON's reference Jetton contract
+- [hl-pm-slippage](https://github.com/ss1738/hl-pm-slippage): checks Hyperliquid's documented slippage formula against 17,855 real fills (Python)
+- [v4-subgraph-tvl-repro](https://github.com/ss1738/v4-subgraph-tvl-repro): shows where the Uniswap v4 subgraph's TVL drifts from real pool balances (Python)
+- [txstory](https://github.com/ss1738/txstory): explains what an EVM transaction did and shows the evidence (TypeScript)
+- [yellowstone-reconcile](https://github.com/ss1738/yellowstone-reconcile): compares Solana blocks from separate providers and flags conflicts (Rust, prototype)
 
-## Building
-- ZovoNotes — NHS GP scribe with from-scratch 119M-parameter clinical ASR (pre-pilot)
-- FINGAURD — RegTech retrieval with refusal-first compliance for FCA-regulated firms (pre-revenue)
+## Merged in other projects
 
-## Research
-- [Praxis](https://github.com/ss1738/Praxis) — MSc dissertation: from-scratch clinical ASR + trust-scoring for NHS GP documentation
-- [euroSAT-CNN-landcover](https://github.com/ss1738/euroSAT-CNN-landcover) — 12-finding research programme on quantized model integrity; feeds qualkit
+- **Sui:** Byzantine faults in the randomised consensus tests ([#28208](https://github.com/MystenLabs/sui/pull/28208)) and stake-based parent selection ([#28671](https://github.com/MystenLabs/sui/pull/28671))
+- **Mysticeti:** identical simulator runs for the same seed ([#328](https://github.com/asonnino/mysticeti/pull/328)), plus two bug fixes ([#296](https://github.com/asonnino/mysticeti/pull/296), [#297](https://github.com/asonnino/mysticeti/pull/297))
+- **Boltz:** corrected the handedness of sulfur and phosphorus centres ([#59](https://github.com/Novel-Therapeutics/boltz-community/pull/59))
 
----
-*For advisory or partnership inquiries: satyawansinghinuk@gmail.com*
+## Formal verification
+
+- [cargo-vouch](https://github.com/ss1738/cargo-vouch): checks whether a Rust function can panic, using Kani
+- [epbs-formal](https://github.com/ss1738/epbs-formal): TLA+ model of Ethereum ePBS (EIP-7732)
+- [clean-poseidon2](https://github.com/ss1738/clean-poseidon2): Lean 4 soundness proof for circomlib's Poseidon(2)
+
+MSc Artificial Intelligence for Business Intelligence, University of Leicester. BSc Physics, Mathematics and Chemistry.
+
+[LinkedIn](https://linkedin.com/in/satyawan-singh-b27006259) · satyawansinghinuk@gmail.com
